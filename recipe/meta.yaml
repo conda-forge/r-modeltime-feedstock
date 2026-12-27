@@ -3,7 +3,7 @@
 
 package:
   name: r-modeltime
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 77fff7c730dbac68dd325374c264dade2342cbc98560bf7875e48731ef2bb3fa
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
